@@ -49,7 +49,7 @@ def tokenize(input_string):
         (r'\|\|', 'T_OR'),
         (r'!', 'T_NOT'),
         (r'[ \t]+', 'T_WHITESPACE'),  # Spaces and tabs only
-        (r'\n', None),                # Ignore newlines
+        (r'\n', None),                # Ignore newlines okay
         (r'.', 'T_UNKNOWN')
     ]
 
