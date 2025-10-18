@@ -4,7 +4,7 @@ from decaf import tokenize  # Import the tokenizer from your decaf.py
 class Parser:
     def __init__(self, tokens):
         self.tokens = tokens
-        self.pos = 0  # Current position in the token list
+        self.pos = 0  # Current position in the token 
 
     def peek(self):
         """Look at the current token type without consuming it."""
